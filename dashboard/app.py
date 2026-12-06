@@ -13,7 +13,7 @@ DATA = BASE / "data"
 
 st.set_page_config(
     page_title="Expedia | Travel Intelligence",
-    page_icon="✈️",
+    page_icon=None,
     layout="wide",
     initial_sidebar_state="expanded"
 )
