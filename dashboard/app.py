@@ -955,7 +955,12 @@ elif page == "Data & Methodology":
 # ==================================================
 
 # PROJECT_LINKS_FOOTER
-st.sidebar.markdown('---')
+st.sidebar.markdown("---")
+
 st.sidebar.markdown(
-    '[Tableau Dashboard](https://public.tableau.com/app/profile/kay.zin1529/viz/ExpediaTravelIntelligence/ExpediaTravelIntelligence)\n[GitHub Repository](https://github.com/kayzin-ajou/expedia-travel-intelligence-analytics)'
+    "[Tableau Dashboard](https://public.tableau.com/app/profile/kay.zin1529/viz/ExpediaTravelIntelligence/ExpediaTravelIntelligence)"
+)
+
+st.sidebar.markdown(
+    "[GitHub Repository](https://github.com/kayzin-ajou/expedia-travel-intelligence-analytics)"
 )
