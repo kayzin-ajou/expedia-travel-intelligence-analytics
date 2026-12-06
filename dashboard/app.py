@@ -372,8 +372,6 @@ st.sidebar.markdown("Competition Data")
 st.sidebar.markdown("**Period**")
 st.sidebar.markdown("Historical Data")
 
-st.sidebar.divider()
-
 # PAGE 1: EXECUTIVE OVERVIEW
 # ==================================================
 
