@@ -1,0 +1,21 @@
+.venv/
+.venv-streamlit/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+data/raw/
+data/staging/
+*.duckdb
+*.wal
+kaggle.json
+.kaggle/
+
+# Large processed datasets - keep locally
+data/processed/**/*.parquet
+*.parquet

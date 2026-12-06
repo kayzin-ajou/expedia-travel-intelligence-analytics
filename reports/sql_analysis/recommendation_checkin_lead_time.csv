@@ -1,0 +1,7 @@
+lead_time_group,event_records,booking_events,booking_event_share_pct,avg_lead_days
+Invalid,8457,617,7.2957,-32.97
+0-1 days,2702512,417674,15.455,0.59
+2-7 days,5447509,635512,11.6661,4.22
+8-30 days,10700024,910235,8.5069,17.73
+31-90 days,11219003,695791,6.2019,54.68
+91+ days,7545705,340864,4.5173,163.61

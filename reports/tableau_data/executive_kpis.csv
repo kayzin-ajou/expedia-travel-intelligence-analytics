@@ -1,0 +1,12 @@
+dataset,metric,value,unit,definition
+Personalized Search,total_searches,399344,count,Distinct search sessions
+Personalized Search,total_impressions,9917530,count,Hotel search-result impressions
+Personalized Search,clicked_impressions,443672,count,Clicked hotel impressions
+Personalized Search,booked_impressions,276593,count,Booked hotel impressions
+Personalized Search,impression_ctr_pct,4.4736,percent,Clicked impressions / total impressions
+Personalized Search,booking_per_impression_pct,2.7889,percent,Booked impressions / total impressions
+Personalized Search,search_booking_rate_pct,69.2618,percent,Searches with booking / distinct searches
+Hotel Recommendations,event_records,37670293,count,Total recommendation events
+Hotel Recommendations,distinct_users,1198786,count,Distinct user IDs
+Hotel Recommendations,booking_events,3000693,count,Events marked as bookings
+Hotel Recommendations,booking_event_share_pct,7.9657,percent,Booking events / total events

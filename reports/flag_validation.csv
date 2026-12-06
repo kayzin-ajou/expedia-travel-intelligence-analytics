@@ -1,0 +1,6 @@
+file,column,invalid_values,null_values,observed_values
+recommendations/test.parquet,is_package,0,0,"0,1"
+recommendations/test.parquet,is_mobile,0,0,"1,0"
+recommendations/train.parquet,is_package,0,0,"1,0"
+recommendations/train.parquet,is_booking,0,0,"1,0"
+recommendations/train.parquet,is_mobile,0,0,"1,0"

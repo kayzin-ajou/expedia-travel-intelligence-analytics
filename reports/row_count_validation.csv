@@ -1,0 +1,7 @@
+file,source_rows,processed_rows,row_count_match
+recommendations/destinations.parquet,62106,62106,True
+recommendations/sample_submission.parquet,2528243,2528243,True
+recommendations/test.parquet,2528243,2528243,True
+recommendations/train.parquet,37670293,37670293,True
+search/test.parquet,6622629,6622629,True
+search/train.parquet,9917530,9917530,True

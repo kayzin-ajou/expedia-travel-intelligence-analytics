@@ -1,0 +1,17 @@
+dataset,metric,value
+Personalized Search,total_searches,399344
+Personalized Search,total_impressions,9917530
+Personalized Search,clicked_impressions,443672
+Personalized Search,booked_impressions,276593
+Personalized Search,searches_with_click,399344
+Personalized Search,searches_with_booking,276593
+Personalized Search,impression_ctr_pct,4.4736
+Personalized Search,booking_per_impression_pct,2.7889
+Personalized Search,search_booking_rate_pct,69.2618
+Personalized Search,gross_booking_value,106911133.07999934
+Hotel Recommendations,event_records,37670293
+Hotel Recommendations,distinct_searches,
+Hotel Recommendations,distinct_users,1198786
+Hotel Recommendations,booking_events,3000693
+Hotel Recommendations,non_booking_events,34669600
+Hotel Recommendations,booking_event_share_pct,7.9657

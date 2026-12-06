@@ -1,0 +1,18 @@
+model,metric,value
+click_bool,roc_auc,0.763578
+click_bool,average_precision,0.158408
+click_bool,brier_score,0.040462
+click_bool,model_ndcg_at_5,0.393049
+click_bool,position_baseline_ndcg_at_5,0.372709
+booking_bool,roc_auc,0.833311
+booking_bool,average_precision,0.160082
+booking_bool,brier_score,0.025081
+booking_bool,model_ndcg_at_5,0.42416
+booking_bool,position_baseline_ndcg_at_5,0.403506
+Hotel Recommendation,Validation Events,100000.0
+Hotel Recommendation,Hits@5,48095.0
+Hotel Recommendation,Hit Rate@5,0.48095
+Hotel Recommendation,MRR@5,0.27439633333333197
+Hotel Recommendation,NDCG@5,0.32542803983188556
+Hotel Recommendation,Global Popularity Hit Rate@5,0.09208
+Hotel Recommendation,Global Popularity MRR@5,0.04773033333333221

@@ -1,0 +1,9 @@
+file,column,invalid_date_count
+data/processed/recommendations/test.parquet,date_time,0
+data/processed/recommendations/test.parquet,srch_ci,1
+data/processed/recommendations/test.parquet,srch_co,0
+data/processed/recommendations/train.parquet,date_time,0
+data/processed/recommendations/train.parquet,srch_ci,0
+data/processed/recommendations/train.parquet,srch_co,0
+data/processed/search/test.parquet,date_time,0
+data/processed/search/train.parquet,date_time,0

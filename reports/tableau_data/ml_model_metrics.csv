@@ -1,0 +1,3 @@
+target,train_rows,validation_rows,training_searches,validation_searches,positive_rate,roc_auc,average_precision,brier_score,model_ndcg_at_5,position_baseline_ndcg_at_5,ndcg_eligible_searches,model_file
+click_bool,593889,149267,24000,6000,0.045007,0.763578,0.158408,0.040462,0.393049,0.372709,6000,models/expedia_click_model.joblib
+booking_bool,593889,149267,24000,6000,0.027883,0.833311,0.160082,0.025081,0.42416,0.403506,4162,models/expedia_booking_model.joblib

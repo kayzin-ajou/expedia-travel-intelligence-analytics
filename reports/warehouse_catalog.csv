@@ -1,0 +1,7 @@
+dataset,table_name,row_count,column_count,source_size_mb,storage_type
+recommendations,destinations,/Users/kayzin/data_analysis/project5/data/processed/recommendations/destinations.parquet,62106,150,54.15,External Parquet View
+recommendations,sample_submission,/Users/kayzin/data_analysis/project5/data/processed/recommendations/sample_submission.parquet,2528243,2,1.04,External Parquet View
+recommendations,test,/Users/kayzin/data_analysis/project5/data/processed/recommendations/test.parquet,2528243,25,75.69,External Parquet View
+recommendations,train,/Users/kayzin/data_analysis/project5/data/processed/recommendations/train.parquet,37670293,27,780.81,External Parquet View
+search,test,/Users/kayzin/data_analysis/project5/data/processed/search/test.parquet,6622629,51,103.68,External Parquet View
+search,train,/Users/kayzin/data_analysis/project5/data/processed/search/train.parquet,9917530,55,164.84,External Parquet View

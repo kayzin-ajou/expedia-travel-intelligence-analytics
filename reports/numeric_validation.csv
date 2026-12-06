@@ -1,0 +1,41 @@
+file,column,invalid_values,minimum,maximum,negative_values
+recommendations/destinations.parquet,srch_destination_id,0,ID,ID,Not evaluated
+recommendations/sample_submission.parquet,hotel_cluster,2528243,ID,ID,Not evaluated
+recommendations/test.parquet,orig_destination_distance,0,0.0056,12206.2318,0
+recommendations/test.parquet,srch_adults_cnt,0,0,9,0
+recommendations/test.parquet,srch_children_cnt,0,0,9,0
+recommendations/test.parquet,srch_rm_cnt,0,0,8,0
+recommendations/test.parquet,hotel_continent,0,ID,ID,Not evaluated
+recommendations/test.parquet,posa_continent,0,ID,ID,Not evaluated
+recommendations/test.parquet,user_id,0,ID,ID,Not evaluated
+recommendations/test.parquet,hotel_market,0,ID,ID,Not evaluated
+recommendations/test.parquet,site_name,0,ID,ID,Not evaluated
+recommendations/test.parquet,user_location_city,0,ID,ID,Not evaluated
+recommendations/test.parquet,srch_destination_id,0,ID,ID,Not evaluated
+recommendations/test.parquet,hotel_country,0,ID,ID,Not evaluated
+recommendations/test.parquet,user_location_country,0,ID,ID,Not evaluated
+recommendations/test.parquet,channel,0,ID,ID,Not evaluated
+recommendations/test.parquet,srch_destination_type_id,0,ID,ID,Not evaluated
+recommendations/test.parquet,user_location_region,0,ID,ID,Not evaluated
+recommendations/train.parquet,orig_destination_distance,0,0.0056,12407.9022,0
+recommendations/train.parquet,srch_adults_cnt,0,0,9,0
+recommendations/train.parquet,srch_children_cnt,0,0,9,0
+recommendations/train.parquet,srch_rm_cnt,0,0,8,0
+recommendations/train.parquet,cnt,0,1,269,0
+recommendations/train.parquet,hotel_continent,0,ID,ID,Not evaluated
+recommendations/train.parquet,posa_continent,0,ID,ID,Not evaluated
+recommendations/train.parquet,user_id,0,ID,ID,Not evaluated
+recommendations/train.parquet,hotel_market,0,ID,ID,Not evaluated
+recommendations/train.parquet,site_name,0,ID,ID,Not evaluated
+recommendations/train.parquet,user_location_city,0,ID,ID,Not evaluated
+recommendations/train.parquet,srch_destination_id,0,ID,ID,Not evaluated
+recommendations/train.parquet,hotel_country,0,ID,ID,Not evaluated
+recommendations/train.parquet,user_location_country,0,ID,ID,Not evaluated
+recommendations/train.parquet,channel,0,ID,ID,Not evaluated
+recommendations/train.parquet,hotel_cluster,0,ID,ID,Not evaluated
+recommendations/train.parquet,srch_destination_type_id,0,ID,ID,Not evaluated
+recommendations/train.parquet,user_location_region,0,ID,ID,Not evaluated
+search/test.parquet,orig_destination_distance,0,0.01,12047.99,0
+search/test.parquet,srch_destination_id,0,ID,ID,Not evaluated
+search/train.parquet,orig_destination_distance,0,0.01,11692.98,0
+search/train.parquet,srch_destination_id,0,ID,ID,Not evaluated

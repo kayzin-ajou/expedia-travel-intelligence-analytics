@@ -1,0 +1,16 @@
+dataset,segment,category,outcome,total,successes,success_rate_pct
+Hotel Recommendations,is_mobile,0,booking_event,32587572,2702986,8.2945
+Hotel Recommendations,is_mobile,1,booking_event,5082721,297707,5.8572
+Hotel Recommendations,is_package,0,booking_event,28293998,2590505,9.1557
+Hotel Recommendations,is_package,1,booking_event,9376295,410188,4.3747
+Hotel Recommendations,channel,0,booking_event,4685201,341358,7.2859
+Hotel Recommendations,channel,1,booking_event,3819309,262254,6.8665
+Hotel Recommendations,channel,10,booking_event,6203,436,7.0289
+Hotel Recommendations,channel,2,booking_event,2966352,179186,6.0406
+Hotel Recommendations,channel,3,booking_event,1676536,94925,5.662
+Hotel Recommendations,channel,4,booking_event,823023,110461,13.4214
+Hotel Recommendations,channel,5,booking_event,2326077,218624,9.3988
+Hotel Recommendations,channel,6,booking_event,60833,2886,4.7441
+Hotel Recommendations,channel,7,booking_event,313195,12463,3.9793
+Hotel Recommendations,channel,8,booking_event,112265,9315,8.2973
+Hotel Recommendations,channel,9,booking_event,20881299,1768785,8.4707

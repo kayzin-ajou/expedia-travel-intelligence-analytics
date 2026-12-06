@@ -1,0 +1,8 @@
+metric,value
+Validation Events,100000
+Hits@5,48095
+Hit Rate@5,0.48095
+MRR@5,0.27439633333333197
+NDCG@5,0.32542803983188556
+Global Popularity Hit Rate@5,0.09208
+Global Popularity MRR@5,0.04773033333333221

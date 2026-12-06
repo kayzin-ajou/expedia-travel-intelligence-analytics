@@ -1,0 +1,39 @@
+{
+  "dataset": "Expedia Personalized Search",
+  "warehouse_table": "search.train",
+  "sampled_searches": 30000,
+  "actual_searches": 30000,
+  "sample_rows": 743156,
+  "features": [
+    "position",
+    "price_usd",
+    "prop_starrating",
+    "prop_review_score",
+    "prop_location_score1",
+    "prop_location_score2",
+    "prop_log_historical_price",
+    "promotion_flag",
+    "srch_length_of_stay",
+    "srch_booking_window",
+    "srch_adults_count",
+    "srch_children_count",
+    "srch_room_count",
+    "srch_saturday_night_bool",
+    "random_bool",
+    "prop_brand_bool",
+    "orig_destination_distance",
+    "search_month",
+    "search_day_of_week",
+    "search_hour"
+  ],
+  "targets": [
+    "click_bool",
+    "booking_bool"
+  ],
+  "split_method": "GroupShuffleSplit by srch_id",
+  "validation_fraction": 0.2,
+  "random_state": 42,
+  "models": [
+    "HistGradientBoostingClassifier"
+  ]
+}

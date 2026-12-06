@@ -1,0 +1,4 @@
+dataset,segment,outcome,observations,categories,chi_square,degrees_of_freedom,p_value,cramers_v,minimum_expected_count,interpretation
+Hotel Recommendations,is_mobile,booking_event,37670293,2,35628.0895,1,0.0,0.030754,404873.02,Statistically significant association
+Hotel Recommendations,is_package,booking_event,37670293,2,219573.4979,1,0.0,0.076347,746885.16,Statistically significant association
+Hotel Recommendations,channel,booking_event,37670293,11,91248.1408,10,0.0,0.049217,494.11,Statistically significant association

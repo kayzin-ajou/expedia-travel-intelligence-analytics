@@ -1,0 +1,7 @@
+file,rows,columns,size_mb
+data/processed/recommendations/destinations.parquet,62106,150,54.15
+data/processed/recommendations/sample_submission.parquet,2528243,2,1.04
+data/processed/recommendations/test.parquet,2528243,25,75.69
+data/processed/recommendations/train.parquet,37670293,27,780.81
+data/processed/search/test.parquet,6622629,51,103.68
+data/processed/search/train.parquet,9917530,55,164.84

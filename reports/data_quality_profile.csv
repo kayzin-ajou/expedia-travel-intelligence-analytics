@@ -1,0 +1,7 @@
+file,size_mb,row_count,column_count,null_cells,null_percentage
+data/staging/recommendations/destinations.csv,131.76,62106,150,0,0.0
+data/staging/recommendations/sample_submission.csv,30.28,2528243,2,0,0.0
+data/staging/recommendations/test.csv,263.74,2528243,22,847499,1.5237
+data/staging/recommendations/train.csv,3881.88,37670293,24,13619168,1.5064
+data/staging/search/test.csv,1427.57,6622629,50,0,0.0
+data/staging/search/train.csv,2248.87,9917530,54,0,0.0

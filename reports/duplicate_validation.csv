@@ -1,0 +1,7 @@
+file,rows,duplicate_candidates,confirmed_duplicate_rows
+data/processed/recommendations/destinations.parquet,62106,0,
+data/processed/recommendations/sample_submission.parquet,2528243,0,
+data/processed/recommendations/test.parquet,2528243,0,
+data/processed/recommendations/train.parquet,37670293,969,969
+data/processed/search/test.parquet,6622629,0,
+data/processed/search/train.parquet,9917530,0,

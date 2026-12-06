@@ -1,0 +1,7 @@
+stay_duration_group,event_records,booking_events,booking_event_share_pct,avg_stay_nights
+Invalid,145602,4,0.0027,-0.98
+1 night,10007295,1293434,12.9249,1.0
+2-3 nights,14129149,1110967,7.8629,2.46
+4-7 nights,11132519,526603,4.7303,5.14
+8-14 nights,1954282,63418,3.2451,9.91
+15+ nights,254358,6267,2.4639,21.92
